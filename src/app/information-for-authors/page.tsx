@@ -62,7 +62,6 @@ export default function InformationForAuthorsPage() {
         </div>
 
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-5xl space-y-16">
-
           {/* Section 1: Registration */}
           <motion.div
             id="registration"
@@ -208,6 +207,30 @@ export default function InformationForAuthorsPage() {
                   included in the proceedings.
                 </li>
               </ol>
+            </div>
+
+            {/* Conference Registration Form */}
+            <div className="pt-6 border-t border-slate-200">
+              <div className="bg-white/60 border border-slate-200 rounded-2xl p-6 md:p-8 space-y-4">
+                <h3 className="text-xl font-bold text-primary">
+                  Conference Registration Form
+                </h3>
+
+                <p className="text-sm md:text-base text-slate-700 leading-relaxed">
+                  Please complete the conference registration form using the
+                  link below.
+                </p>
+
+                <a
+                  href="https://forms.gle/8UXKrSs7dHfgS9qx7"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white font-semibold px-6 py-3 rounded-xl shadow-md transition-all"
+                >
+                  Open Registration Form
+                  <ChevronRight className="h-4 w-4" />
+                </a>
+              </div>
             </div>
 
             {/* Steps to Pay for Registration */}
@@ -471,7 +494,6 @@ export default function InformationForAuthorsPage() {
               announced during the valedictory session of the conference.
             </p>
           </motion.div>
-
         </div>
       </section>
     </div>

@@ -49,16 +49,17 @@ export const speakersData: Speaker[] = [
     type: "Keynote",
   },
   {
-    id: "5",
-    name: "Dr. Rahul Prajesh",
-    designation:
-      "Scientist 'E'",
-    affiliation:
-      "CSIR- Central Electronics Engineering Research Institute, \npilani",
-    image: "/speaker/Dr-Rahul-Prajesh.jpg",
-    bio: "...",
-    type: "Keynote",
-  },
+  id: "5",
+  name: "Prof. Sérgio Duarte Correia",
+  designation:
+    "Professor ",
+  affiliation:
+    "Portalegre Polytechnic University, Portugal",
+  image: "/speaker/sergio-duarte-correia.jpg",
+  bio:
+    "Prof. Sérgio Duarte Correia received his Ph.D. in Electrical and Computer Engineering from the University of Coimbra, Portugal, in 2020. He is a Professor at Portalegre Polytechnic University, where he heads the Laboratory for Electronics and Instrumentation (LEI). His research interests include Embedded Artificial Intelligence, Soft Computing, Embedded Systems, and Computer Architecture.",
+  type: "Keynote",
+},
   {
     id: "6",
     name: "Dr.Mayur Prakash Bonkile",

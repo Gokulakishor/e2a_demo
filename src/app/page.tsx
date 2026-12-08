@@ -680,8 +680,9 @@ export default function Home() {
               { date: "October 30, 2026", originalDate: "October 26, 2026", event: "Paper Submission Deadline", extended: true, highlight: true, id: "T-01" },
               { date: "November 25, 2026", event: "Notification of Acceptance", highlight: false, id: "T-02" },
               { date: "December 31, 2026", event: "Camera Ready Paper Submission", highlight: false, id: "T-03" },
-              { date: "November 15, 2026", event: "Early Bird Registration", highlight: true, id: "T-04" },
+              { date: "December 19, 2026", event: "Early Bird Registration", highlight: true, id: "T-04" },
               { date: "January 20-22, 2027", event: "Conference Dates", highlight: false, id: "T-05" },
+              { date: "December 31, 2026", event: "Late Registration Deadline", highlight: true, id: "T-06" },
             ].map((item, i) => (
               <motion.div 
                 key={i}
