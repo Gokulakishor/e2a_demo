@@ -6,7 +6,6 @@ import {
   CreditCard,
   Laptop,
   Users,
-  BriefcaseBusiness,
 } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 
@@ -97,9 +96,12 @@ export default function PreConference() {
                 className="max-w-md w-full"
               >
                 <Card className="border border-slate-200 bg-white/80 hover:bg-white hover:border-accent hover:shadow-xl rounded-2xl transition-all duration-300 overflow-hidden group relative">
+
                   <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-primary to-accent" />
 
                   <CardContent className="p-8 text-center flex flex-col items-center">
+
+                    {/* Organizer Photo */}
                     <img
                       src="/speaker/Dr%20Manikandan%20P.jpg"
                       alt="Dr. Manikandan P"
@@ -116,11 +118,19 @@ export default function PreConference() {
                       CodenPlay Robotics, Bangalore
                     </p>
 
-        
-
                     <p className="text-sm text-slate-500 mt-3 leading-relaxed font-normal">
                       Industrial Automation and IIoT Technologies
                     </p>
+
+                    {/* CodenPlay Robotics Logo */}
+                    <div className="mt-6 pt-5 border-t border-slate-200 w-full flex justify-center">
+                      <img
+                        src="/public/Logo-CodenPlay.jpg"
+                        alt="CodenPlay Robotics Logo"
+                        className="w-64 md:w-80 h-auto object-contain"
+                      />
+                    </div>
+
                   </CardContent>
                 </Card>
               </motion.div>
@@ -148,6 +158,7 @@ export default function PreConference() {
                 <h3 className="font-normal text-slate-800 mb-1">
                   Workshop Title
                 </h3>
+
                 <p className="text-slate-600 font-normal">
                   Real time applications of Industry 4.0
                 </p>
@@ -164,6 +175,7 @@ export default function PreConference() {
                 <h3 className="font-normal text-slate-800 mb-1">
                   Eligibility and Prerequisites
                 </h3>
+
                 <p className="text-slate-600 font-normal">
                   Engineering students from any branch are eligible to
                   participate.
@@ -181,6 +193,7 @@ export default function PreConference() {
                 <h3 className="font-normal text-slate-800 mb-1">
                   Maximum Number of Participants
                 </h3>
+
                 <p className="text-slate-600 font-normal">
                   Approximately 50–60 participants.
                 </p>
@@ -197,6 +210,7 @@ export default function PreConference() {
                 <h3 className="font-normal text-slate-800 mb-1">
                   Laptop Requirements
                 </h3>
+
                 <p className="text-slate-600 font-normal">
                   Participants are required to bring their own laptops.
                   Mac users must have a Windows Virtual Machine installed.
@@ -214,16 +228,21 @@ export default function PreConference() {
                 <h3 className="font-normal text-slate-800 mb-1">
                   Registration Fee
                 </h3>
+
                 <p className="text-primary font-normal">
                   ₹500 per participant.
                 </p>
               </div>
             </div>
-              <div className="border-t border-slate-200 pt-5 mt-2">
-  <p className="text-sm md:text-base text-slate-600 font-normal text-center">
-    A separate registration is required to attend this pre-conference workshop.
-  </p>
-</div>
+
+            {/* Separate Registration Note */}
+            <div className="border-t border-slate-200 pt-5 mt-2">
+              <p className="text-sm md:text-base text-slate-600 font-normal text-center">
+                A separate registration is required to attend this
+                pre-conference workshop.
+              </p>
+            </div>
+
           </motion.div>
         </div>
       </section>

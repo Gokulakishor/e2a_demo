@@ -320,11 +320,21 @@ export default function RegistrationPage() {
             </ol>
           </motion.div>
 
-          <div className="text-center">
-            <p className="text-sm text-slate-500 font-light">
-              Payment details and portal link will be updated soon. For queries, please contact e2a@ei.nits.ac.in
-            </p>
-          </div>
+          ```tsx
+<div className="text-center space-y-4">
+  <p className="text-sm text-slate-500 font-light">
+    Payment details and portal link will be updated soon. For queries, please contact e2a@ei.nits.ac.in
+  </p>
+
+  <a
+    href="https://forms.gle/jtgjw3qjDeVEdoJG7"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-flex items-center rounded-lg bg-blue-600 px-6 py-3 text-white font-semibold hover:bg-blue-700 transition"
+  >
+    Apply for Student Travel Grant
+  </a>
+</div>
         </div>
       </section>
     </div>
