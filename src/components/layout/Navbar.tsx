@@ -150,19 +150,19 @@ export function Navbar() {
   <Link
     href="/#important-dates"
     className="flex h-full items-center overflow-hidden"
-    aria-label="Submission deadline extended. View important dates."
+    aria-label="Submission Over. View important dates."
   >
     <div className="flex min-w-max animate-marquee items-center gap-3 px-4">
       <Megaphone className="h-4 w-4 shrink-0 text-amber-300" />
 
       <span className="text-xs font-semibold uppercase tracking-wider">
-        Submission Deadline Extended — Click Here to View Important Dates
+        Submission Over — Click Here to View Important Dates
       </span>
 
       <span className="text-amber-300">✦</span>
 
       <span className="text-xs font-semibold uppercase tracking-wider">
-        Submission Deadline Extended — Click Here to View Important Dates
+        Submission Over — Click Here to View Important Dates
       </span>
     </div>
   </Link>

@@ -285,28 +285,44 @@ export default function Home() {
       </section>
 
       {/* SPONSOR LOGO TICKER */}
-      <section className="w-full py-10 border-y border-slate-200/50 bg-white/40 backdrop-blur-sm relative z-20 overflow-hidden">
-        <div className="container mx-auto px-4">
-          <p className="text-center text-[10px] font-mono tracking-widest text-slate-500 uppercase mb-6 font-bold">Sponsored By</p>
-          <div className="flex justify-center items-center gap-8 md:gap-16 flex-wrap transition-opacity duration-300">
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              whileHover={{ scale: 1.05 }}
-              className="px-4"
-            >
-              <a href="https://www.facebook.com/profile.php?id=100063651499588" target="_blank" rel="noopener noreferrer">
-                <img 
-                  src="https://res.cloudinary.com/dprjiwgfo/image/upload/f_auto,q_auto/v1784866285/logooo_iuwxlj.png" 
-                  alt="Sponsor Logo" 
-                  className="h-16 md:h-20 object-contain drop-shadow-sm"
-                />
-              </a>
-            </motion.div>
-          </div>
-        </div>
-      </section>
+<section className="w-full py-12 border-y border-slate-200/50 bg-white/40 backdrop-blur-sm relative z-20">
+  <div className="container mx-auto px-4">
+    <p className="text-center text-xs font-mono tracking-widest text-slate-500 uppercase mb-8">
+      Sponsored By
+    </p>
+
+    <div className="flex justify-center items-center gap-12 md:gap-20 flex-wrap">
+
+     {/* DRDO */}
+<div className="flex items-center justify-center">
+  <img
+    src="/sponsors/drdo.png"
+    alt="DRDO"
+    className="h-20 md:h-24 w-auto object-contain"
+  />
+</div>
+
+{/* ANRF */}
+<div className="flex items-center justify-center">
+  <img
+    src="/sponsors/anrf.png"
+    alt="Anusandhan National Research Foundation"
+    className="h-20 md:h-24 w-auto object-contain"
+  />
+</div>
+
+      {/* Major Ashish Kumar Roy Foundation */}
+      <div className="flex items-center justify-center">
+        <img
+          src="https://res.cloudinary.com/dprjiwgfo/image/upload/f_auto,q_auto/v1784866285/logooo_iuwxlj.png"
+          alt="Major Ashish Kumar Roy Foundation"
+          className="h-20 md:h-24 w-auto object-contain"
+        />
+      </div>
+
+    </div>
+  </div>
+</section>
 
       {/* CONFERENCE STATS / IMPACT SECTION */}
       <section className="py-24 relative z-20">
@@ -752,7 +768,21 @@ export default function Home() {
           <div className="flex justify-center flex-wrap gap-6 mb-20">
             {[
               { name: "Springer", role: "Publication Partner", desc: "Lecture Notes in Electrical Engineering", status: "(Approval pending )" },
-              { name: "MAKRF", role: "Best Presentation Award Sponsor", desc: "Major Ashish Kumar Roy Foundation", image: "https://res.cloudinary.com/dprjiwgfo/image/upload/f_auto,q_auto/v1784866285/logooo_iuwxlj.png" }
+              { name: "MAKRF", role: "Best Presentation Award Sponsor", desc: "Major Ashish Kumar Roy Foundation", image: "https://res.cloudinary.com/dprjiwgfo/image/upload/f_auto,q_auto/v1784866285/logooo_iuwxlj.png" },
+              {
+  name: "DRDO",
+  role: "Sponsor",
+  desc: "Defence Research and Development Organisation",
+  status: "",
+  image: "/sponsors/drdo.png",
+},
+{
+  name: "ANRF",
+  role: "Sponsor",
+  desc: "Anusandhan National Research Foundation",
+  status: "",
+  image: "/sponsors/anrf.png",
+},
             ].map((sponsor, idx) => (
               <motion.div
                 key={idx}
