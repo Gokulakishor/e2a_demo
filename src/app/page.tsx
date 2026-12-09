@@ -680,9 +680,11 @@ export default function Home() {
               { date: "October 30, 2026", originalDate: "October 26, 2026", event: "Paper Submission Deadline", extended: true, highlight: true, id: "T-01" },
               { date: "November 25, 2026", event: "Notification of Acceptance", highlight: false, id: "T-02" },
               { date: "December 31, 2026", event: "Camera Ready Paper Submission", highlight: false, id: "T-03" },
-              { date: "December 19, 2026", event: "Early Bird Registration", highlight: true, id: "T-04" },
-              { date: "January 20-22, 2027", event: "Conference Dates", highlight: false, id: "T-05" },
-              { date: "December 31, 2026", event: "Late Registration Deadline", highlight: true, id: "T-06" },
+              { date: "December 19, 2026", event: "Early Bird Registration Deadline", highlight: true, id: "T-04" },
+              { date: "December 31, 2026", event: "Late Registration Deadline", highlight: true, id: "T-05" },
+              { date: "January 20-22, 2027", event: "Conference Dates", highlight: false, id: "T-06" },
+              
+              
             ].map((item, i) => (
               <motion.div 
                 key={i}
@@ -768,8 +770,13 @@ export default function Home() {
           {/* Active Sponsors Grid */}
           <div className="flex justify-center flex-wrap gap-6 mb-20">
             {[
-              { name: "Springer", role: "Publication Partner", desc: "Lecture Notes in Electrical Engineering", status: "(Approval pending )" },
-              { name: "MAKRF", role: "Best Presentation Award Sponsor", desc: "Major Ashish Kumar Roy Foundation", image: "https://res.cloudinary.com/dprjiwgfo/image/upload/f_auto,q_auto/v1784866285/logooo_iuwxlj.png" },
+              {
+  name: "ANRF",
+  role: "Sponsor",
+  desc: "Anusandhan National Research Foundation",
+  status: "",
+  image: "/sponsors/anrf.png",
+},
               {
   name: "DRDO",
   role: "Sponsor",
@@ -777,13 +784,10 @@ export default function Home() {
   status: "",
   image: "/sponsors/drdo.png",
 },
-{
-  name: "ANRF",
-  role: "Sponsor",
-  desc: "Anusandhan National Research Foundation",
-  status: "",
-  image: "/sponsors/anrf.png",
-},
+              { name: "MAKRF", role: "Best Presentation Award Sponsor", desc: "Major Ashish Kumar Roy Foundation", image: "https://res.cloudinary.com/dprjiwgfo/image/upload/f_auto,q_auto/v1784866285/logooo_iuwxlj.png" },
+              { name: "Springer", role: "Publication Partner", desc: "Lecture Notes in Electrical Engineering", status: "(Approval pending )" },
+              
+              
             ].map((sponsor, idx) => (
               <motion.div
                 key={idx}

@@ -314,15 +314,7 @@ export default function InformationForAuthorsPage() {
                   </p>
                 </div>
 
-                <div className="bg-white/60 border border-slate-100 p-4 rounded-xl">
-                  <h5 className="font-semibold text-slate-800 text-sm mb-1">
-                    What is the preferred mode of paying registration fees for
-                    Indian participants in INR?
-                  </h5>
-                  <p className="text-slate-600 font-light text-sm">
-                    Electronic fund transfer to the conference bank account.
-                  </p>
-                </div>
+              
 
                 <div className="bg-white/60 border border-slate-100 p-4 rounded-xl">
                   <h5 className="font-semibold text-slate-800 text-sm mb-1">
